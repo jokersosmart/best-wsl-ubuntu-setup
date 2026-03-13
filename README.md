@@ -184,6 +184,11 @@ source "$HOME/.cargo/env"
 # Upgrade Rust is you already installed long time ago
 rustup update stable
 
+# 2026/03/14 update {
+# 需先安裝 yazi-build
+cargo install yazi-build
+#}
+
 # yazi: https://yazi-rs.github.io/
 cargo install --locked yazi-fm yazi-cli
 # Catppuccin Frappe Flavor for Yazi
